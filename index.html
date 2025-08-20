@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quarterly Earnings Report</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/black.min.css">
+    <!-- Highlight.js for code syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/monokai.min.css">
+    <!-- MathJax for rendering equations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Title Slide with Email -->
+            <section>
+                <h2>Quarterly Earnings Report</h2>
+                <p>Q3 2025</p>
+                <p>Contact: <a href="mailto:23f3003285@ds.study.iitm.ac.in">23f3003285@ds.study.iitm.ac.in</a></p>
+                <aside class="notes">
+                    Welcome stakeholders. Briefly introduce the purpose of the presentation: to review Q3 2025 financial performance.
+                </aside>
+            </section>
+
+            <!-- Slide 2: Markdown Slide -->
+            <section data-markdown>
+                <textarea data-template>
+                    ## Financial Highlights
+
+                    - **Revenue**: $12.5M, up 15% YoY
+                    - **Net Income**: $3.2M, margin improved to 25.6%
+                    - **EPS**: $0.45, beating estimates by $0.05
+
+                    *Data as of Q3 2025*
+                </textarea>
+                <aside class="notes">
+                    Highlight key metrics. Emphasize revenue growth and margin improvement. Pause for questions if needed.
+                </aside>
+            </section>
+
+            <!-- Slide 3: Animated Fragments -->
+            <section>
+                <h2>Key Performance Drivers</h2>
+                <ul>
+                    <li class="fragment fade-in">Increased market share in digital payments</li>
+                    <li class="fragment fade-in">Cost optimization in operations</li>
+                    <li class="fragment fade-in">Strategic investments in AI analytics</li>
+                </ul>
+                <aside class="notes">
+                    Use fragments to reveal each driver one at a time. Explain each point briefly to maintain audience engagement.
+                </aside>
+            </section>
+
+            <!-- Slide 4: Code Sample with Syntax Highlighting -->
+            <section>
+                <h2>Revenue Calculation Logic</h2>
+                <pre><code data-trim data-noescape class="python">
+                    def calculate_revenue(transactions, fee_rate=0.02):
+                        total = sum(t['amount'] for t in transactions)
+                        revenue = total * fee_rate
+                        return revenue
+
+                    # Example usage
+                    transactions = [{'amount': 1000}, {'amount': 2000}]
+                    revenue = calculate_revenue(transactions)
+                    print(f"Revenue: ${revenue}")
+                </code></pre>
+                <aside class="notes">
+                    Explain that this Python code models our transaction fee revenue. Highlight its simplicity and scalability.
+                </aside>
+            </section>
+
+            <!-- Slide 5: Mathematical Equations -->
+            <section>
+                <h2>Financial Metrics</h2>
+                <p>Net Profit Margin:</p>
+                <p>\[ \text{Net Profit Margin} = \frac{\text{Net Income}}{\text{Revenue}} \times 100 \]</p>
+                <p>For Q3 2025: \[ \text{Net Profit Margin} = \frac{3.2M}{12.5M} \times 100 = 25.6\% \]</p>
+                <p>Compound Annual Growth Rate (CAGR):</p>
+                <p>\[ \text{CAGR} = \left( \frac{\text{Ending Value}}{\text{Beginning Value}} \right)^{\frac{1}{n}} - 1 \]</p>
+                <aside class="notes">
+                    Walk through the equations. Explain how the net profit margin reflects efficiency and CAGR projects growth.
+                </aside>
+            </section>
+
+            <!-- Slide 6: Closing Slide -->
+            <section>
+                <h2>Thank You</h2>
+                <p>Questions? Contact: <a href="mailto:23f3003285@ds.study.iitm.ac.in">23f3003285@ds.study.iitm.ac.in</a></p>
+                <aside class="notes">
+                    Invite questions and thank the audience. Be prepared to discuss next steps or future projections.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <!-- Reveal.js and Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/plugin/markdown/markdown.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/plugin/highlight/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/plugin/notes/notes.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+        });
+    </script>
+</body>
+</html>
